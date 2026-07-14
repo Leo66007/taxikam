@@ -1,0 +1,70 @@
+{
+    "company": {
+        "name": "Taxi Kam",
+        "legal": "Taxi-Kam Sàrl",
+        "group": "Groupe Kam Sàrl",
+        "address": "Av. des Portes-Rouges 55",
+        "zip": "2000",
+        "city": "Neuchâtel",
+        "country": "CH"
+    },
+    "contact": {
+        "phone": "032 725 22 22",
+        "phone_intl": "+41327252222",
+        "email": "info@taxi-kam.ch"
+    },
+    "booking": {
+        "min_advance_hours": 36
+    },
+    "tarifs": {
+        "ville": {
+            "km": 4,
+            "prise_en_charge": 6.5,
+            "attente_heure": 70,
+            "bagage": 1,
+            "bagages_max": 5,
+            "minimum": 10
+        },
+        "hors_ville": {
+            "km": 4.5,
+            "prise_en_charge": 6.5,
+            "attente_heure": 70,
+            "bagage": 1,
+            "bagages_max": 5,
+            "minimum": 10
+        },
+        "avs_etudiants": {
+            "km": 3.5,
+            "prise_en_charge": 6.5,
+            "attente_heure": 70,
+            "bagage": 1,
+            "bagages_max": 5,
+            "minimum": 10
+        },
+        "handicap": {
+            "km": 5,
+            "prise_en_charge": 20,
+            "attente_heure": 70,
+            "accompagnement_heure": 60,
+            "minimum": 40
+        }
+    },
+    "bons": {
+        "valeur": 100,
+        "prix": 85
+    },
+    "zones": [
+        "Neuchâtel",
+        "Hauterive",
+        "Saint-Blaise",
+        "Marin-Epagnier",
+        "Peseux",
+        "Corcelles-Cormondrèche",
+        "Auvernier",
+        "Colombier",
+        "Boudry",
+        "Val-de-Ruz",
+        "La Chaux-de-Fonds",
+        "Littoral neuchâtelois"
+    ]
+}

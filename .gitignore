@@ -1,0 +1,40 @@
+# ============================================================
+# TAXI KAM — fichiers à exclure du dépôt
+# ============================================================
+
+# Données envoyées par les utilisateurs (recréées à la volée)
+data/reservations.json
+data/devis.json
+data/messages.json
+data/candidatures.json
+
+# Identifiants admin (générés au premier accès)
+data/admin.json
+
+# Documents uploadés par les candidats (PDF / images)
+data/uploads/*
+!data/uploads/.gitkeep
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs éventuels
+*.log
+error_log
+
+# Dépendances (si un jour Composer est ajouté)
+/vendor/
+composer.lock
+
+# Environnement
+.env
+.env.local

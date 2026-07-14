@@ -1,0 +1,2 @@
+# Accès direct interdit (les fichiers sont servis via admin/download.php)
+Require all denied
